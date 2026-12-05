@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png?v=1796293451"><meta name="theme-color" content="#16121f"><script>window.DA_DEMO=1</script>
+<head><link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png?v=1796464676"><meta name="theme-color" content="#16121f"><script>window.DA_DEMO=1</script>
 <meta charset="utf-8">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, viewport-fit=cover, user-scalable=no">
 <title>Dragon Amulet demo</title>
@@ -347,7 +347,7 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
 
 <div class="overlay" id="scrTitle">
   <div class="panel title">
-    <div class="tleft"><h1>Dragon Amulet<span class="tm">™</span></h1><p class="ver">Beta 0.9.210</p><a id="appLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/download/" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;color:var(--gold,#ffcf3a);font-size:9px" hidden>Get the Mac and Windows app</a><a id="statusLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/status/" target="_blank" rel="noopener" style="display:block;margin-top:4px;color:var(--gold,#ffcf3a);font-size:9px">Game status: outages and known problems</a></div><div class="tright">
+    <div class="tleft"><h1>Dragon Amulet<span class="tm">™</span></h1><p class="ver">Beta 0.9.211</p><a id="appLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/download/" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;color:var(--gold,#ffcf3a);font-size:9px" hidden>Get the Mac and Windows app</a><a id="statusLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/status/" target="_blank" rel="noopener" style="display:block;margin-top:4px;color:var(--gold,#ffcf3a);font-size:9px">Game status: outages and known problems</a></div><div class="tright">
     <button class="btn primary" id="btnContinue" hidden>Continue<small id="continueInfo"></small></button><button id="btnContinueOld" hidden></button>
     <button class="btn" id="btnNew">New game</button>
     <button class="btn" id="btnMP">Multiplayer</button>
@@ -484,6 +484,8 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
     <p>Test world (on the title screen) starts a world of its own with a God menu: give yourself any item, upgrade gear, recruit soldiers, spawn enemies or animals and change the speed of the world. It starts with a farm nearby, and the God menu's World tab builds more farms, ripens crops, sets the time of day and the weather, and starts raids and sieges. Buildings and upgrades cost nothing there. The Scene editor, also under Test world, is a flat world for placing blocks, creatures and buildings by hand.</p>
     <h3>What changed lately</h3>
     <p>The newest changes. Everything older is in the version history on the wiki.</p>
+    <h3>New in Beta 0.9.211</h3>
+    <p><b>Vines:</b> a vine that hangs down to a slope stays in one piece; its bottom used to be drawn on the slope, apart from the rest.</p>
     <h3>New in Beta 0.9.210</h3>
     <p><b>Torches on fence posts:</b> tapping or clicking a fence post with a torch in your hand puts the torch on top of the post again.</p>
     <h3>New in Beta 0.9.209</h3>
@@ -561,17 +563,12 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
     <p><b>Daggers:</b> both daggers strike when you attack. On a slash the two blades sweep across each other, and on a stab the second follows right behind the first. Soldiers with daggers do the same.</p>
     <h3>New in Beta 0.9.202</h3>
     <p><b>Pickaxes:</b> no message names or hints at the pickaxe a block needs. When a block is too hard for the pickaxe you hold, the aim box turns red and the block stays.</p>
-    <h3>New in Beta 0.9.201</h3>
-    <p><b>Daggers:</b> a pair of daggers is held one in each hand, and a strike is one blade while the other hand keeps its own. The arm that holds your item keeps one color while you walk.</p>
-    <p><b>Animals by biome:</b> goats live only in the mountains and on the dragon's island. Deer, squirrels, robins and boars live in forests; cows, sheep, horses, pigs and sparrows on open grassland; bears and wolves in forests and mountains. Ice, desert, shore and sea animals are where they were.</p>
-    <p><b>Buildings:</b> the ground under a building on filled land is dark like any other ground (it used to glow in the shape of the old hillside). Arrow slits take the look of the wall they are set in, whatever it is made of. Walking through a doorway, you pass under the wall above it.</p>
-    <p><b>Windows:</b> an item's name shows once when you point at it. In the Villagers window a new wanderer's jobs are open under Assign; someone who already has a job keeps Reassign in their own window.</p>
 </div>
 </div>
 
 <div class="overlay" id="scrPause" hidden>
   <div class="panel">
-    <h2 style="margin-bottom:6px">Paused</h2><p class="ver" style="text-align:left">Dragon Amulet™ Beta 0.9.210</p>
+    <h2 style="margin-bottom:6px">Paused</h2><p class="ver" style="text-align:left">Dragon Amulet™ Beta 0.9.211</p>
     <p id="saveStatus" style="margin-top:10px"></p>
     <p id="mpPauseInfo" hidden style="color:var(--gold)"></p>
     <button class="btn primary" id="btnResume">Resume</button>
@@ -841,7 +838,7 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
     <h1>The Dragon Falls</h1>
     <div id="endText"></div>
     <div class="credits"><div class="roll">
-      <p><b>Dragon Amulet™</b><br>Beta 0.9.210</p><p>Game design<br><b>Kinard Sproles</b></p><p>Built with<br><b>Claude</b></p>
+      <p><b>Dragon Amulet™</b><br>Beta 0.9.211</p><p>Game design<br><b>Kinard Sproles</b></p><p>Built with<br><b>Claude</b></p>
       <p>Pixel art, music and sound<br>made by the game itself</p><p>Pixel font<br>Press Start 2P by CodeMan38<br>SIL Open Font License 1.1</p><p>Inspired by the classics of<br>mining, building and<br>side-view adventure</p><p>Thank you for playing</p></div></div>
     <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" id="endKeep" style="flex:1">Keep playing</button><button class="btn" id="endNGP" style="flex:1">New game plus<small>A new world with tougher enemies. You keep your character, gear, soldiers and pets.</small></button></div>
   </div>
@@ -866,7 +863,7 @@ const SAVE_KEY = DA_NS+'slot1', SAVE_V = 14;
 // Beta 0.9.173 (Kinard: "removes all lines for blocks so that they meld better"): no dark outline where a block meets
 // open air (23_rendering.js) and no bevel edge inside the block pictures (makeTex in 03_block_textures.js), so ground reads as one mass.
 var BLOCK_OUTLINES=false, BLOCK_BEVEL=false;
-const GAME_VERSION='Beta 0.9.210', INV_N=63, CHEST_N=81;
+const GAME_VERSION='Beta 0.9.211', INV_N=63, CHEST_N=81;
 const RAID_SMALL_START=8;   /* 0.9.208 (Kinard): raids pushed back 5 days: the small faction raids and marches on your village from day 8 (was 3), village raids and dragon raids from day 10 (RAID_START, was 5), sieges from day 20 (was 15) */
 const SKY = 96; // rows of sky realm above the normal world (worlds made before Beta 0.9 have 72, kept in their save)
 let skyOff = SKY, barrierY = SKY-4;
@@ -26935,6 +26932,7 @@ pieceAt(2396,{key:'fossilshow',name:'Fossil display',w:2,h:2,hard:0.8,sell:30,ne
 const SLOPE_PLANTS=new Set([...PLANTS,...NEEDS_GROUND].filter(id=>id!=null&&id!==B.TORCH&&BLOCKS[id]&&!BLOCKS[id].solid&&!DOOR_IDS.has(id)&&!PIECE_IDS.has(id)));
 try{ for(const id of Object.keys(SAP_KIND).map(Number)) SLOPE_PLANTS.add(id); }catch(e){}
 try{ for(const id of Object.keys(CROPS_STAGE).map(Number)) if(BLOCKS[id]&&!BLOCKS[id].solid) SLOPE_PLANTS.add(id); }catch(e){}
+try{ for(const id of HANG_IDS) SLOPE_PLANTS.delete(id); }catch(e){}   // 0.9.211: vines and roots hang from above, so they stay put over a slope
 function plantOnSlope(x,y){ const s=torchOnSlope(x,y); if(!s) return null; return {dx:s.dx,drop:s.drop,tilt:s.tilt*0.5}; }
 let plantBaseTex=null;
 { for(const id of SLOPE_PLANTS) ORE_LOOK.add(id);
