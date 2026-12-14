@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png?v=1796464676"><meta name="theme-color" content="#16121f"><script>window.DA_DEMO=1</script>
+<head><link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png?v=1797224866"><meta name="theme-color" content="#16121f"><script>window.DA_DEMO=1</script>
 <meta charset="utf-8">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, viewport-fit=cover, user-scalable=no">
 <title>Dragon Amulet demo</title>
@@ -347,7 +347,7 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
 
 <div class="overlay" id="scrTitle">
   <div class="panel title">
-    <div class="tleft"><h1>Dragon Amulet<span class="tm">™</span></h1><p class="ver">Beta 0.9.211</p><a id="appLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/download/" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;color:var(--gold,#ffcf3a);font-size:9px" hidden>Get the Mac and Windows app</a><a id="statusLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/status/" target="_blank" rel="noopener" style="display:block;margin-top:4px;color:var(--gold,#ffcf3a);font-size:9px">Game status: outages and known problems</a></div><div class="tright">
+    <div class="tleft"><h1>Dragon Amulet<span class="tm">™</span></h1><p class="ver">Beta 0.9.212</p><a id="appLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/download/" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;color:var(--gold,#ffcf3a);font-size:9px" hidden>Get the Mac and Windows app</a><a id="statusLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/status/" target="_blank" rel="noopener" style="display:block;margin-top:4px;color:var(--gold,#ffcf3a);font-size:9px">Game status: outages and known problems</a></div><div class="tright">
     <button class="btn primary" id="btnContinue" hidden>Continue<small id="continueInfo"></small></button><button id="btnContinueOld" hidden></button>
     <button class="btn" id="btnNew">New game</button>
     <button class="btn" id="btnMP">Multiplayer</button>
@@ -484,6 +484,9 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
     <p>Test world (on the title screen) starts a world of its own with a God menu: give yourself any item, upgrade gear, recruit soldiers, spawn enemies or animals and change the speed of the world. It starts with a farm nearby, and the God menu's World tab builds more farms, ripens crops, sets the time of day and the weather, and starts raids and sieges. Buildings and upgrades cost nothing there. The Scene editor, also under Test world, is a flat world for placing blocks, creatures and buildings by hand.</p>
     <h3>What changed lately</h3>
     <p>The newest changes. Everything older is in the version history on the wiki.</p>
+    <h3>New in Beta 0.9.212</h3>
+    <p><b>Soldiers fight again:</b> your soldiers and pets attack enemies again in every world, your own and a friend's, including soldiers who came with your hero from another save. Since Beta 0.9.209 they were called back to you every moment, so they could be hurt but never struck back.</p>
+    <p><b>Chests under water:</b> the whole chest sits under the water, both halves and the lid. A chest put down in water also gets its second half, and chests already under water in your world are mended when it opens.</p>
     <h3>New in Beta 0.9.211</h3>
     <p><b>Vines:</b> a vine that hangs down to a slope stays in one piece; its bottom used to be drawn on the slope, apart from the rest.</p>
     <h3>New in Beta 0.9.210</h3>
@@ -561,14 +564,12 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
     <p><b>Chests:</b> the chest window has a line that names the item you point at or tap and says what it is. Chests in the world no longer hold staffs. The bag-full message is gone: an item that does not fit simply lies on the ground.</p>
     <h3>New in Beta 0.9.203</h3>
     <p><b>Daggers:</b> both daggers strike when you attack. On a slash the two blades sweep across each other, and on a stab the second follows right behind the first. Soldiers with daggers do the same.</p>
-    <h3>New in Beta 0.9.202</h3>
-    <p><b>Pickaxes:</b> no message names or hints at the pickaxe a block needs. When a block is too hard for the pickaxe you hold, the aim box turns red and the block stays.</p>
 </div>
 </div>
 
 <div class="overlay" id="scrPause" hidden>
   <div class="panel">
-    <h2 style="margin-bottom:6px">Paused</h2><p class="ver" style="text-align:left">Dragon Amulet™ Beta 0.9.211</p>
+    <h2 style="margin-bottom:6px">Paused</h2><p class="ver" style="text-align:left">Dragon Amulet™ Beta 0.9.212</p>
     <p id="saveStatus" style="margin-top:10px"></p>
     <p id="mpPauseInfo" hidden style="color:var(--gold)"></p>
     <button class="btn primary" id="btnResume">Resume</button>
@@ -838,7 +839,7 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
     <h1>The Dragon Falls</h1>
     <div id="endText"></div>
     <div class="credits"><div class="roll">
-      <p><b>Dragon Amulet™</b><br>Beta 0.9.211</p><p>Game design<br><b>Kinard Sproles</b></p><p>Built with<br><b>Claude</b></p>
+      <p><b>Dragon Amulet™</b><br>Beta 0.9.212</p><p>Game design<br><b>Kinard Sproles</b></p><p>Built with<br><b>Claude</b></p>
       <p>Pixel art, music and sound<br>made by the game itself</p><p>Pixel font<br>Press Start 2P by CodeMan38<br>SIL Open Font License 1.1</p><p>Inspired by the classics of<br>mining, building and<br>side-view adventure</p><p>Thank you for playing</p></div></div>
     <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" id="endKeep" style="flex:1">Keep playing</button><button class="btn" id="endNGP" style="flex:1">New game plus<small>A new world with tougher enemies. You keep your character, gear, soldiers and pets.</small></button></div>
   </div>
@@ -863,7 +864,7 @@ const SAVE_KEY = DA_NS+'slot1', SAVE_V = 14;
 // Beta 0.9.173 (Kinard: "removes all lines for blocks so that they meld better"): no dark outline where a block meets
 // open air (23_rendering.js) and no bevel edge inside the block pictures (makeTex in 03_block_textures.js), so ground reads as one mass.
 var BLOCK_OUTLINES=false, BLOCK_BEVEL=false;
-const GAME_VERSION='Beta 0.9.211', INV_N=63, CHEST_N=81;
+const GAME_VERSION='Beta 0.9.212', INV_N=63, CHEST_N=81;
 const RAID_SMALL_START=8;   /* 0.9.208 (Kinard): raids pushed back 5 days: the small faction raids and marches on your village from day 8 (was 3), village raids and dragon raids from day 10 (RAID_START, was 5), sieges from day 20 (was 15) */
 const SKY = 96; // rows of sky realm above the normal world (worlds made before Beta 0.9 have 72, kept in their save)
 let skyOff = SKY, barrierY = SKY-4;
@@ -1902,7 +1903,7 @@ function washAway(j){ const id=world[j]; const x=j%W, y=(j/W)|0; const keep={[B.
 const PASS=new Set([B.MUSH_STEM,B.CAP_B,B.CAP_G,B.CAP_R,B.CAP_O,B.AMETHYST,B.LOG,B.LEAVES,B.ROOTS,B.CRYSTAL_BLOCK,B.SPRUCE_LOG,B.BIRCH_LOG,B.PALM_LOG,B.JUNGLE_LOG,B.DARK_LOG,B.BIRCH_LEAVES,B.JUNGLE_LEAVES,B.DARK_LEAVES,B.PINE_LEAF]);
 let wetDeco=new Map();
 const CHEST_WET=new Set([50,67,68,1042]);
-function chestPartAt(i){ const l=world[i-1]; return CHEST_WET.has(l)||(l===B.WATER&&CHEST_WET.has(wetDeco.get(i-1))); }
+function chestPartAt(i){ const w=j=>CHEST_WET.has(world[j])||(world[j]===B.WATER&&CHEST_WET.has(wetDeco.get(j))); return w(i-1)||w(i+1); }   // 0.9.212: the second half can be on either side
 const wetOK=(id,i)=>id===0||FLOWABLE.has(id)||PASS.has(id)||CHEST_WET.has(id)||(id===B.PART&&i!=null&&chestPartAt(i));
 function supported(j){ const b=j+W; if(b>=W*H) return true; const id=world[b]; return BLOCKS[id].solid||(id===B.WATER&&liq[b]===8); }
 // spread a body of water sideways until its surface is level (never more than one step apart)
@@ -4533,7 +4534,9 @@ function render(){
   const wt=performance.now()/1000;
   // water is drawn in 2-pixel steps so partly filled tiles show their level
   for(let y=ty0;y<=ty1;y++){ const row=y*W; for(let x=tx0;x<=tx1;x++){ const i=row+x; if(world[i]!==B.WATER) continue; const X=x*T, Y=y*T;
-    { const dk=wetDeco.get(i); if(dk===B.PART){} else if(dk&&CHEST_WET.has(dk)&&dk!==1042){ const pr=world[i+1]===B.PART||wetDeco.get(i+1)===B.PART; ctx.drawImage(wideChest(dk),pr?X:X-16,Y-4); } else if(dk&&TEX[dk]) ctx.drawImage(TEX[dk],X,Y); }
+    { const dk=wetDeco.get(i), wc=j=>{ const d=wetDeco.get(j); return world[j]===B.WATER&&d&&CHEST_WET.has(d)&&d!==1042; }, wp=j=>world[j]===B.PART||(world[j]===B.WATER&&wetDeco.get(j)===B.PART);
+      if(dk===B.PART){ if(wc(i+1)&&!wp(i+2)) ctx.drawImage(wideChest(wetDeco.get(i+1),x+1,y),X,Y-4); }   /* 0.9.212: a chest whose second half is on its left is drawn from that half, before either half's water, so the whole chest is under it */
+      else if(dk&&CHEST_WET.has(dk)&&dk!==1042){ const pr=wp(i+1); if(pr) ctx.drawImage(wideChest(dk,x,y),X,Y-4); else if(!(world[i-1]===B.WATER&&wetDeco.get(i-1)===B.PART)) ctx.drawImage(wideChest(dk,x,y),X-16,Y-4); } else if(dk&&TEX[dk]) ctx.drawImage(TEX[dk],X,Y); }
     if(!liqShow||liqShow.length!==W*H) liqShow=new Float32Array(W*H); liqShow[i]+=(liq[i]-liqShow[i])*0.3; const lv=liqShow[i]; const above=y>0?world[i-W]:0; const full=above===B.WATER&&liq[i]>=8; const h=full?T:Math.max(1,Math.round(lv*2)); const top=Y+T-h;
     ctx.fillStyle=y-seaY>6?'rgba(22,70,160,0.8)':'rgba(38,98,200,0.66)'; ctx.fillRect(X,top,T,h);
     if(!full&&above!==B.WATER&&!isSolid(x,y-1)){ const w=lv>=7?Math.round(Math.sin(wt*2+x*0.9)*1.2):0; ctx.fillStyle='rgba(170,220,255,0.85)'; ctx.fillRect(X,top+Math.max(0,w),T,1);
@@ -27806,8 +27809,9 @@ if(!(BLOCKS[GLOWSTICK]&&BLOCKS[GLOWSTICK].name)&&!ITEMS[GLOWSTICK]){
 // ---- 3. a chest in water ----
 function drawChestsInWater(){ if(!world||!liq) return; const tx0=Math.max(1,Math.floor(camX/T)), tx1=Math.min(W-2,Math.ceil((camX+viewW)/T)), ty0=Math.max(1,Math.floor(camY/T)), ty1=Math.min(H-2,Math.ceil((camY+viewH)/T));
   for(let y=ty0;y<=ty1;y++){ const row=y*W; for(let x=tx0;x<=tx1;x++){ const i=row+x; if(!isChestId(world[i])) continue; const lv=Math.max(world[i+1]===B.WATER?liq[i+1]:0, world[i-1]===B.WATER?liq[i-1]:0); if(lv<=0) continue;
-      const full=world[i-W]===B.WATER; const top=full?0:T-Math.max(1,Math.round(lv*2)); ctx.fillStyle=y-seaY>6?'rgba(22,70,160,0.8)':'rgba(38,98,200,0.66)'; ctx.fillRect(x*T,y*T+top,T,T-top);
-      if(!full){ ctx.fillStyle='rgba(170,220,255,0.85)'; ctx.fillRect(x*T,y*T+top,T,1); } } } }
+      const full=world[i-W]===B.WATER; const top=full?0:T-Math.max(1,Math.round(lv*2)); ctx.fillStyle=y-seaY>6?'rgba(22,70,160,0.8)':'rgba(38,98,200,0.66)'; const px=world[i+1]===B.PART?x+1:world[i-1]===B.PART?x-1:x, a=Math.min(x,px), w=(Math.abs(px-x)+1)*T;   // 0.9.212: both halves of the chest, not just the cell it is keyed on
+      ctx.fillRect(a*T,y*T+top,w,T-top); if(full) ctx.fillRect(a*T,y*T-4,w,4);
+      if(!full){ ctx.fillStyle='rgba(170,220,255,0.85)'; ctx.fillRect(a*T,y*T+top,w,1); } } } }
 { const _wf=drawWaterFront; drawWaterFront=function(...a){ const r=_wf(...a); try{ drawChestsInWater(); }catch(e){} return r; }; }
 // ---- 4. more Atlantean buildings ----
 function buildAtlHouse(cx,gy,R,put,bput){ const HW=4, HT=6;
@@ -30439,10 +30443,11 @@ function openDoorTouch(e){ const x0=Math.floor(e.x/T), x1=Math.floor((e.x+e.w-0.
 // banner is not drawn either (its lift stays). Show brings them all back beside you.
 let hideArmyT=0;
 function hideCandidate(e){ return !!e&&e!==player&&!e.dead&&!e.ghost&&!e.stationed&&!e.post&&!e.crewing&&player&&e.team===player.team&&((player.party||[]).includes(e)||(e.tamed&&!e.pen&&!e.fpen&&e.mode!=='stay'&&e.mode!=='farm')||(!!e.tameMon&&!e.fpen)); }
-function armyHideTick(){ if(!player||!world) return; const on=!!settings.hideArmy&&!player.dead;
-  for(const e of ents){ if(e.armyHid){ if(!on||e.dead||!hideCandidate(e)){ e.armyHid=false; e.aboard=false; e.x=player.x+player.w/2-e.w/2; e.y=player.y+player.h-e.h; e.vx=e.vy=0; try{ freeSpotFor(e); }catch(err){} } else { e.x=player.x+player.w/2-e.w/2; e.y=player.y+player.h-e.h; e.target=null; } }
+let hideArmyWas=false;   // 0.9.212: the reset below ran every quarter second while Hide was off, so soldiers never picked a target (Kinard, 2026-12-14)
+function armyHideTick(){ if(!player||!world) return; const on=!!settings.hideArmy&&!player.dead; let back=false;
+  for(const e of ents){ if(e.armyHid){ back=true; if(!on||e.dead||!hideCandidate(e)){ e.armyHid=false; e.aboard=false; e.x=player.x+player.w/2-e.w/2; e.y=player.y+player.h-e.h; e.vx=e.vy=0; try{ freeSpotFor(e); }catch(err){} } else { e.x=player.x+player.w/2-e.w/2; e.y=player.y+player.h-e.h; e.target=null; } }
     else if(on&&!e.aboard&&hideCandidate(e)){ e.aboard=true; e.armyHid=true; e.target=null; } }
-  if(!on) try{ allyReset(); }catch(e){} }
+  if(!on&&(hideArmyWas||back)) try{ allyReset(); }catch(e){} hideArmyWas=on; }   /* only the moment they come back, not every tick */
 { const _u=update; update=function(dt,...a){ const r=_u(dt,...a); try{ if(state==='play'||state==='inv'){ if((hideArmyT-=dt)<=0){ hideArmyT=0.25; armyHideTick(); } } }catch(e){ console.warn(e); } return r; }; }
 // the button says what it does now
 { const _ah=armyHideRender; armyHideRender=function(...a){ const r=_ah(...a); try{ const b=$('#armyHide'); if(b) b.title=settings.hideArmy?'Your soldiers and pets are back home while you build. Tap to bring them back':'Send your soldiers and pets home while you build, out of your way'; }catch(e){} hideArmyT=0; return r; }; }
@@ -31006,6 +31011,22 @@ setInterval(()=>{ try{ playedTick(); }catch(e){} },1000);   /* windows can stop 
 function slotPlayed(n){ try{ const si=slotInfo(n), s=si&&si.meta&&si.meta.summary; if(!s) return 0; if(s.played) return s.played; const d=s.dayCount||s.day; return d?Math.max(0,(d-1)*DAY_LEN):0;   /* worlds saved before 0.9.209: from their days */ }catch(e){ return 0; } }
 { const _rs=renderSlots; renderSlots=function(...a){ const r=_rs(...a); try{ for(const b of document.querySelectorAll('#slotList [data-play]')){ const n=+b.dataset.play, t=b.querySelector('b'); if(!t||t.querySelector('.wplayed')) continue; const sec=slotPlayed(n); if(!sec) continue;
         t.insertAdjacentHTML('beforeend',` <span class="muted wplayed" style="font-weight:normal">· played ${playedText(sec)}</span>`); } }catch(e){ console.warn(e); } return r; }; }
+// ===== Beta 0.9.212: the whole chest under water (Kinard, 2026-12-14: "Fix the chests that are underwater so that the entire wooden chest
+// is underwater and not just half of it") =====
+// A chest is two cells: the chest and its B.PART. When water ran into a chest whose B.PART was on its LEFT, chestPartAt (04_world.js) only
+// looked for a chest to the part's left, so the part was not kept in wetDeco and simply became water. The chest was then drawn from its
+// right cell, over the left cell's water, and the left half showed dry. chestPartAt looks both ways now, 23_rendering.js draws such a chest
+// from its left half before either half's water, and 98zxz_zz274_underwater.js tints both halves of a chest that water stands beside.
+// Older worlds: a flooded chest with no half beside it gets its half back on the side the drawing uses (left first), once.
+function wetChestHalves(){ let n=0; if(!wetDeco||!wetDeco.size) return 0;
+  const half=j=>world[j]===B.PART||(world[j]===B.WATER&&wetDeco.get(j)===B.PART), bare=j=>world[j]===B.WATER&&!wetDeco.has(j);
+  for(const [i,d] of [...wetDeco]){ if(world[i]!==B.WATER||!CHEST_WET.has(d)||d===1042) continue; if(half(i-1)||half(i+1)) continue;
+    const j=bare(i-1)?i-1:bare(i+1)?i+1:-1; if(j<0) continue; wetDeco.set(j,B.PART); n++; }
+  return n; }
+{ const _lf=legacyFixes; legacyFixes=function(...a){ const r=_lf(...a); try{ if(home&&(home.wetChestV||0)<1&&!isGuest()){ home.wetChestV=1; wetChestHalves(); } }catch(e){ console.warn(e); } return r; }; }
+// A chest put down in water never got its second half: water counted as something a station must keep (hard as bedrock), so the
+// part cell stayed water. Water gives way like air now; once the part is down, water flows back over both halves and keeps them.
+{ const _sk=stationKeeps; stationKeeps=function(t){ return t!==B.WATER&&_sk(t); }; }
 // ===================== Beta 0.9.69: chests in shared worlds are changed by operations, not copies =====================
 // (step 11 of docs/MULTIPLAYER_REVIEW.md) Before, every player sent whole chests and the newest copy won, so two players
 // at one chest lost items. Now the host owns every chest:
