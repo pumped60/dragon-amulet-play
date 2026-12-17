@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png?v=1797224866"><meta name="theme-color" content="#16121f"><script>window.DA_DEMO=1</script>
+<head><link rel="icon" type="image/png" sizes="192x192" href="../icon-192.png?v=1797503096"><meta name="theme-color" content="#16121f"><script>window.DA_DEMO=1</script>
 <meta charset="utf-8">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, viewport-fit=cover, user-scalable=no">
 <title>Dragon Amulet demo</title>
@@ -347,7 +347,7 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
 
 <div class="overlay" id="scrTitle">
   <div class="panel title">
-    <div class="tleft"><h1>Dragon Amulet<span class="tm">™</span></h1><p class="ver">Beta 0.9.212</p><a id="appLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/download/" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;color:var(--gold,#ffcf3a);font-size:9px" hidden>Get the Mac and Windows app</a><a id="statusLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/status/" target="_blank" rel="noopener" style="display:block;margin-top:4px;color:var(--gold,#ffcf3a);font-size:9px">Game status: outages and known problems</a></div><div class="tright">
+    <div class="tleft"><h1>Dragon Amulet<span class="tm">™</span></h1><p class="ver">Beta 0.9.213</p><a id="appLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/download/" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;color:var(--gold,#ffcf3a);font-size:9px" hidden>Get the Mac and Windows app</a><a id="statusLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/status/" target="_blank" rel="noopener" style="display:block;margin-top:4px;color:var(--gold,#ffcf3a);font-size:9px">Game status: outages and known problems</a></div><div class="tright">
     <button class="btn primary" id="btnContinue" hidden>Continue<small id="continueInfo"></small></button><button id="btnContinueOld" hidden></button>
     <button class="btn" id="btnNew">New game</button>
     <button class="btn" id="btnMP">Multiplayer</button>
@@ -484,6 +484,8 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
     <p>Test world (on the title screen) starts a world of its own with a God menu: give yourself any item, upgrade gear, recruit soldiers, spawn enemies or animals and change the speed of the world. It starts with a farm nearby, and the God menu's World tab builds more farms, ripens crops, sets the time of day and the weather, and starts raids and sieges. Buildings and upgrades cost nothing there. The Scene editor, also under Test world, is a flat world for placing blocks, creatures and buildings by hand.</p>
     <h3>What changed lately</h3>
     <p>The newest changes. Everything older is in the version history on the wiki.</p>
+    <h3>New in Beta 0.9.213</h3>
+    <p><b>Friends' fights:</b> in a friend's world, an enemy your pet or soldier hits no longer vanishes as if it had died while the host's game still has it alive. A guess at its health now gives way to the host's number after a moment.</p>
     <h3>New in Beta 0.9.212</h3>
     <p><b>Soldiers fight again:</b> your soldiers and pets attack enemies again in every world, your own and a friend's, including soldiers who came with your hero from another save. Since Beta 0.9.209 they were called back to you every moment, so they could be hurt but never struck back.</p>
     <p><b>Chests under water:</b> the whole chest sits under the water, both halves and the lid. A chest put down in water also gets its second half, and chests already under water in your world are mended when it opens.</p>
@@ -562,14 +564,12 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
     <p><b>Windows:</b> the bar you drag a window by stays at the top while you scroll, so you can move the window at any time. On phones and tablets a window's header stays at the top too, and dragging it moves the window.</p>
     <p><b>Broken blocks:</b> crumbled stone, crumbled brick and broken planks no longer show what is behind them through their gaps, and each comes in five looks.</p>
     <p><b>Chests:</b> the chest window has a line that names the item you point at or tap and says what it is. Chests in the world no longer hold staffs. The bag-full message is gone: an item that does not fit simply lies on the ground.</p>
-    <h3>New in Beta 0.9.203</h3>
-    <p><b>Daggers:</b> both daggers strike when you attack. On a slash the two blades sweep across each other, and on a stab the second follows right behind the first. Soldiers with daggers do the same.</p>
 </div>
 </div>
 
 <div class="overlay" id="scrPause" hidden>
   <div class="panel">
-    <h2 style="margin-bottom:6px">Paused</h2><p class="ver" style="text-align:left">Dragon Amulet™ Beta 0.9.212</p>
+    <h2 style="margin-bottom:6px">Paused</h2><p class="ver" style="text-align:left">Dragon Amulet™ Beta 0.9.213</p>
     <p id="saveStatus" style="margin-top:10px"></p>
     <p id="mpPauseInfo" hidden style="color:var(--gold)"></p>
     <button class="btn primary" id="btnResume">Resume</button>
@@ -839,7 +839,7 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
     <h1>The Dragon Falls</h1>
     <div id="endText"></div>
     <div class="credits"><div class="roll">
-      <p><b>Dragon Amulet™</b><br>Beta 0.9.212</p><p>Game design<br><b>Kinard Sproles</b></p><p>Built with<br><b>Claude</b></p>
+      <p><b>Dragon Amulet™</b><br>Beta 0.9.213</p><p>Game design<br><b>Kinard Sproles</b></p><p>Built with<br><b>Claude</b></p>
       <p>Pixel art, music and sound<br>made by the game itself</p><p>Pixel font<br>Press Start 2P by CodeMan38<br>SIL Open Font License 1.1</p><p>Inspired by the classics of<br>mining, building and<br>side-view adventure</p><p>Thank you for playing</p></div></div>
     <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" id="endKeep" style="flex:1">Keep playing</button><button class="btn" id="endNGP" style="flex:1">New game plus<small>A new world with tougher enemies. You keep your character, gear, soldiers and pets.</small></button></div>
   </div>
@@ -864,7 +864,7 @@ const SAVE_KEY = DA_NS+'slot1', SAVE_V = 14;
 // Beta 0.9.173 (Kinard: "removes all lines for blocks so that they meld better"): no dark outline where a block meets
 // open air (23_rendering.js) and no bevel edge inside the block pictures (makeTex in 03_block_textures.js), so ground reads as one mass.
 var BLOCK_OUTLINES=false, BLOCK_BEVEL=false;
-const GAME_VERSION='Beta 0.9.212', INV_N=63, CHEST_N=81;
+const GAME_VERSION='Beta 0.9.213', INV_N=63, CHEST_N=81;
 const RAID_SMALL_START=8;   /* 0.9.208 (Kinard): raids pushed back 5 days: the small faction raids and marches on your village from day 8 (was 3), village raids and dragon raids from day 10 (RAID_START, was 5), sieges from day 20 (was 15) */
 const SKY = 96; // rows of sky realm above the normal world (worlds made before Beta 0.9 have 72, kept in their save)
 let skyOff = SKY, barrierY = SKY-4;
@@ -31120,6 +31120,7 @@ function netNow(o){ const b=o.nb, c=o.nc; if(!b||!b.length||!c||c.off==null) ret
     try{ const clk=MP.curClk, ts=MP.curTs; for(const m of list){ const g=MP.ghosts.get(m[0]); if(!g) continue;
         if(clk&&ts!=null) netPush(g,clk,ts,m[2],m[3],m[7]||0,m[8]||0);
         // health: a hit predicted here keeps the bar down until the host's own sample agrees
+        g.hostHp=g.hp;   // 0.9.213: the host's own number, before a guess holds the bar down
         if(g.predHp!=null){ if(performance.now()-g.predAt<1200&&g.predHp<g.hp) g.hp=Math.max(1,g.predHp); else g.predHp=null; }
         // 3: who it is after
         const tg=m[9]; g.tgtKey=tg||0; g.target=!tg?null:tg===MP.myKey?player:(tg[0]==='u'?ents.find(e=>!e.dead&&e.mpUid===+tg.slice(1))||null:null); } }catch(e){ console.warn(e); }
@@ -31242,9 +31243,10 @@ document.addEventListener('visibilitychange',()=>{ if(document.hidden&&typeof MP
 // 2. A world you join is saved under its code as well as in Friend's world (slot 5): Continue lists every one of them
 //    (FW_KEY, slot keys f_<code>); Play copies it into slot 5 and opens it, Delete forgets it.
 MP.predKills=new Map();
+const PRED_KEEP=600;   // 0.9.213: hits closer together than this add up; after it the host's health counts again (a hit the host never got, or a pet's slower hits, guessed a kill that never happened: I42)
 function predictKill(g){ const now=performance.now(); g.killShown=true; try{ puff(cxOf(g),cyOf(g),'#e8e4d8',10,90); bleed(g,8); if(typeof sfx==='function') sfx('kill',cxOf(g),cyOf(g)); }catch(e){} try{ awardXp(g); }catch(e){}
   g.dead=true; MP.ghosts.delete(g.nid); MP.predKills.set(g.nid,{t:now,sq:MP.hitSeq}); }
-{ const _gh=mpGhostHit; mpGhostHit=function(g,amt,...a){ if(!g||g.iframesG>0) return _gh(g,amt,...a); const hp0=(g.predHp!=null&&g.predRaw!=null)?g.predRaw:g.hp; const ctx=netHitCtx||{}, src=ctx.src;
+{ const _gh=mpGhostHit; mpGhostHit=function(g,amt,...a){ if(!g||g.iframesG>0) return _gh(g,amt,...a); const hp0=(g.predHp!=null&&g.predRaw!=null&&performance.now()-(g.predAt||0)<PRED_KEEP)?g.predRaw:(g.hostHp??g.hp);   /* 0.9.213: an old guess gives way to the host's health */ const ctx=netHitCtx||{}, src=ctx.src;
     const r=_gh(g,amt,...a); try{ if(!MP.netHost||g.dead) return r; let boost=1; try{ if(src&&player&&src.team===player.team) boost=allyBoost(); }catch(e){} const d=Math.max(1,Math.round(amt*boost*30/(30+(g.def||0))));
       g.predRaw=hp0-d; if(g.predRaw<=0&&g.kind!=='animal'&&!g.boss&&!g.warlord&&!g.bigBoss&&!g.isBoss) predictKill(g); }catch(e){} return r; }; }
 // the host's list skips a guessed kill for a moment; a late answer that it lived brings it back
