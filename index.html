@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><link rel="apple-touch-icon" href="icon-180.png?v=1797503096"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=1797503096"><link rel="manifest" href="manifest.webmanifest?v=1797503096"><meta name="apple-mobile-web-app-title" content="Dragon Amulet"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#16121f"><script>if(location.protocol.startsWith("http")&&"serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});let daInstall=null; addEventListener("beforeinstallprompt",e=>{ e.preventDefault(); daInstall=e; const b=document.getElementById("daInstallBtn"); if(b) b.hidden=false; });addEventListener("DOMContentLoaded",()=>{ const t=document.querySelector("#scrTitle .panel")||document.getElementById("scrTitle"); if(!t) return; const b=document.createElement("button"); b.id="daInstallBtn"; b.className="btn"; b.hidden=!daInstall; b.textContent="Install on this computer"; b.style.marginTop="8px"; b.onclick=async()=>{ if(!daInstall) return; daInstall.prompt(); await daInstall.userChoice; daInstall=null; b.hidden=true; }; t.appendChild(b); });addEventListener("appinstalled",()=>{ const b=document.getElementById("daInstallBtn"); if(b) b.hidden=true; });</script>
+<head><link rel="apple-touch-icon" href="icon-180.png?v=1798538175"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png?v=1798538175"><link rel="manifest" href="manifest.webmanifest?v=1798538175"><meta name="apple-mobile-web-app-title" content="Dragon Amulet"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#16121f"><script>if(location.protocol.startsWith("http")&&"serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});let daInstall=null; addEventListener("beforeinstallprompt",e=>{ e.preventDefault(); daInstall=e; const b=document.getElementById("daInstallBtn"); if(b) b.hidden=false; });addEventListener("DOMContentLoaded",()=>{ const t=document.querySelector("#scrTitle .panel")||document.getElementById("scrTitle"); if(!t) return; const b=document.createElement("button"); b.id="daInstallBtn"; b.className="btn"; b.hidden=!daInstall; b.textContent="Install on this computer"; b.style.marginTop="8px"; b.onclick=async()=>{ if(!daInstall) return; daInstall.prompt(); await daInstall.userChoice; daInstall=null; b.hidden=true; }; t.appendChild(b); });addEventListener("appinstalled",()=>{ const b=document.getElementById("daInstallBtn"); if(b) b.hidden=true; });</script>
 <meta charset="utf-8">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, viewport-fit=cover, user-scalable=no">
 <title>Dragon Amulet</title>
@@ -347,7 +347,7 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
 
 <div class="overlay" id="scrTitle">
   <div class="panel title">
-    <div class="tleft"><h1>Dragon Amulet<span class="tm">™</span></h1><p class="ver">Beta 0.9.213</p><a id="appLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/download/" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;color:var(--gold,#ffcf3a);font-size:9px" hidden>Get the Mac and Windows app</a><a id="statusLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/status/" target="_blank" rel="noopener" style="display:block;margin-top:4px;color:var(--gold,#ffcf3a);font-size:9px">Game status: outages and known problems</a></div><div class="tright">
+    <div class="tleft"><h1>Dragon Amulet<span class="tm">™</span></h1><p class="ver">Beta 0.9.214</p><a id="appLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/download/" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;color:var(--gold,#ffcf3a);font-size:9px" hidden>Get the Mac and Windows app</a><a id="statusLink" class="ver" href="https://pumped60.github.io/dragon-amulet-play/status/" target="_blank" rel="noopener" style="display:block;margin-top:4px;color:var(--gold,#ffcf3a);font-size:9px">Game status: outages and known problems</a></div><div class="tright">
     <button class="btn primary" id="btnContinue" hidden>Continue<small id="continueInfo"></small></button><button id="btnContinueOld" hidden></button>
     <button class="btn" id="btnNew">New game</button>
     <button class="btn" id="btnMP">Multiplayer</button>
@@ -484,6 +484,8 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
     <p>Test world (on the title screen) starts a world of its own with a God menu: give yourself any item, upgrade gear, recruit soldiers, spawn enemies or animals and change the speed of the world. It starts with a farm nearby, and the God menu's World tab builds more farms, ripens crops, sets the time of day and the weather, and starts raids and sieges. Buildings and upgrades cost nothing there. The Scene editor, also under Test world, is a flat world for placing blocks, creatures and buildings by hand.</p>
     <h3>What changed lately</h3>
     <p>The newest changes. Everything older is in the version history on the wiki.</p>
+    <h3>New in Beta 0.9.214</h3>
+    <p><b>Friends' worlds:</b> when your game fetches a fresh copy of the host's world in the middle of play, you stay where you walked to. Before, it put you back where you stood when the copy started to download, a few seconds earlier.</p>
     <h3>New in Beta 0.9.213</h3>
     <p><b>Friends' fights:</b> in a friend's world, an enemy your pet or soldier hits no longer vanishes as if it had died while the host's game still has it alive. A guess at its health now gives way to the host's number after a moment.</p>
     <h3>New in Beta 0.9.212</h3>
@@ -555,21 +557,12 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
     <p><b>Village ground:</b> ground your village fills in has a dirt wall behind it, so no sky shows where you dig. Torches left under it are filled over, and where the raised ground ended in a cliff it slopes down to the land beside it.</p>
     <p><b>Shelves and wall pieces:</b> shelves, racks, sconces and other wall pieces can stand on a floor as well as hang on a back wall. Mounted pieces are made from the thing they show: mounted antlers need deer antlers, a sword rack needs a sword.</p>
     <p><b>Time played:</b> each hero shows how long you have played it, on the hero list and in the pause window.</p>
-    <h3>New in Beta 0.9.204</h3>
-    <p><b>Ten kinds of horses:</b> Chestnut, Bay, Palomino and Pinto on open grassland, the Black horse and the Dapple gray in forests, the Mountain pony and the Red roan in the mountains, the Dune runner in the desert and the Snow draft on ice islands. Each has its own look, health and speed, a tamed horse keeps its kind, and a foal takes after one of its parents.</p>
-    <p><b>Taming food:</b> every animal is tamed with the food it eats: raw meat for wolves, bears, foxes and owls, raw fish for hawks, eagles, penguins and polar bears, vegetables for rabbits, boars and pigs, fruit for deer, wheat, corn or bread for cows, sheep and goats, seeds for small birds, insects for frogs and hedgehogs, and fruit or vegetables for horses. The game tells you what an animal wants when you try. A Beastmaster still tames with a touch.</p>
-    <p><b>Pets heal:</b> tamed animals and tamed cave creatures get their health back a few seconds after a fight ends. An animal on the Fight job is attacked by enemies and can die; the Pet and Farm jobs keep it safe.</p>
-    <p><b>Animals stay out of villages:</b> wild animals no longer appear between the houses, turn back at the edge of a village and walk out if they end up inside.</p>
-    <p><b>Grappling hooks pull faster:</b> the first hook pulls half again as fast as before, the second twice as fast as the first and the best three times as fast.</p>
-    <p><b>Windows:</b> the bar you drag a window by stays at the top while you scroll, so you can move the window at any time. On phones and tablets a window's header stays at the top too, and dragging it moves the window.</p>
-    <p><b>Broken blocks:</b> crumbled stone, crumbled brick and broken planks no longer show what is behind them through their gaps, and each comes in five looks.</p>
-    <p><b>Chests:</b> the chest window has a line that names the item you point at or tap and says what it is. Chests in the world no longer hold staffs. The bag-full message is gone: an item that does not fit simply lies on the ground.</p>
 </div>
 </div>
 
 <div class="overlay" id="scrPause" hidden>
   <div class="panel">
-    <h2 style="margin-bottom:6px">Paused</h2><p class="ver" style="text-align:left">Dragon Amulet™ Beta 0.9.213</p>
+    <h2 style="margin-bottom:6px">Paused</h2><p class="ver" style="text-align:left">Dragon Amulet™ Beta 0.9.214</p>
     <p id="saveStatus" style="margin-top:10px"></p>
     <p id="mpPauseInfo" hidden style="color:var(--gold)"></p>
     <button class="btn primary" id="btnResume">Resume</button>
@@ -839,7 +832,7 @@ body:not(.hudmin):not(.minioff) #topright{ top:calc(var(--st) + 60px + var(--mmh
     <h1>The Dragon Falls</h1>
     <div id="endText"></div>
     <div class="credits"><div class="roll">
-      <p><b>Dragon Amulet™</b><br>Beta 0.9.213</p><p>Game design<br><b>Kinard Sproles</b></p><p>Built with<br><b>Claude</b></p>
+      <p><b>Dragon Amulet™</b><br>Beta 0.9.214</p><p>Game design<br><b>Kinard Sproles</b></p><p>Built with<br><b>Claude</b></p>
       <p>Pixel art, music and sound<br>made by the game itself</p><p>Pixel font<br>Press Start 2P by CodeMan38<br>SIL Open Font License 1.1</p><p>Inspired by the classics of<br>mining, building and<br>side-view adventure</p><p>Thank you for playing</p></div></div>
     <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" id="endKeep" style="flex:1">Keep playing</button><button class="btn" id="endNGP" style="flex:1">New game plus<small>A new world with tougher enemies. You keep your character, gear, soldiers and pets.</small></button></div>
   </div>
@@ -864,7 +857,7 @@ const SAVE_KEY = DA_NS+'slot1', SAVE_V = 14;
 // Beta 0.9.173 (Kinard: "removes all lines for blocks so that they meld better"): no dark outline where a block meets
 // open air (23_rendering.js) and no bevel edge inside the block pictures (makeTex in 03_block_textures.js), so ground reads as one mass.
 var BLOCK_OUTLINES=false, BLOCK_BEVEL=false;
-const GAME_VERSION='Beta 0.9.213', INV_N=63, CHEST_N=81;
+const GAME_VERSION='Beta 0.9.214', INV_N=63, CHEST_N=81;
 const RAID_SMALL_START=8;   /* 0.9.208 (Kinard): raids pushed back 5 days: the small faction raids and marches on your village from day 8 (was 3), village raids and dragon raids from day 10 (RAID_START, was 5), sieges from day 20 (was 15) */
 const SKY = 96; // rows of sky realm above the normal world (worlds made before Beta 0.9 have 72, kept in their save)
 let skyOff = SKY, barrierY = SKY-4;
@@ -31183,7 +31176,12 @@ mpEdit=function(x,y){ if(typeof MP==='undefined'||!MP.on||!MP.guest||MP.applying
 function netResync(hostWs){ const now=performance.now(); if(MP.rsAt&&now-MP.rsAt<30000) return; MP.rsAt=now; MP.resyncs=(MP.resyncs||0)+1;
   if(MP.room&&MP.room.fetchWorld){ netFetch(); } else { MP.rsSeq=(MP.rsSeq||0)+1; MP.rsWs=hostWs||null; MP.rsWait=true; } }
 // a fresh copy without moving the player (joining puts you back where you left off; a resync keeps you where you are)
-async function netFetch(){ const x=player.x, y=player.y, _rp=mpRestorePos; mpRestorePos=function(){}; try{ await mpSyncWorld(); }catch(e){ console.warn(e); } finally{ mpRestorePos=_rp; player.x=x; player.y=y; player.vx=player.vy=0; if(collides(player)) freeSpotFor(player); } }
+// 0.9.214: the place is kept around the moment the copy is put in, not from before the download (a download takes seconds,
+// and putting the player back to where they stood when it started undid every step they took meanwhile)
+async function netFetch(){ const _rp=mpRestorePos, _as=applySnapshot; mpRestorePos=function(){};
+  const mine=function(...a){ const x=player.x, y=player.y, vx=player.vx, vy=player.vy; try{ return _as(...a); } finally{ player.x=x; player.y=y; player.vx=vx; player.vy=vy; if(collides(player)) freeSpotFor(player); } };
+  applySnapshot=mine;
+  try{ await mpSyncWorld(); }catch(e){ console.warn(e); } finally{ mpRestorePos=_rp; if(applySnapshot===mine) applySnapshot=_as; } }
 { const _fp=mpFromPeer; mpFromPeer=function(r,d,...a){ const behind=!!(typeof MP!=='undefined'&&MP.guest&&d&&d.host&&d.fs&&MP.facApplied>0&&MP.facApplied<d.fs-1); const res=_fp(r,d,...a);
     try{ if(behind) netResync(d.ws);
       if(MP.guest&&d&&d.host&&MP.rsWait&&d.ws&&d.ws!==MP.rsWs){ MP.rsWait=false; netFetch(); }
